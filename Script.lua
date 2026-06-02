@@ -1,14 +1,3 @@
-Made By Vrex488
-text
-
-```
-================================================================================
-  PALOESC (PALO) - CODE SPECIALIST
-================================================================================
-```
-
-```lua
-loadstring([[
 local Players = game:GetService("Players")
 local LocalPlayer = Players.LocalPlayer
 local RunService = game:GetService("RunService")
@@ -346,5 +335,3 @@ LocalPlayer.OnTeleport:Connect(function()
 end)
 
 print("Rivals Key Farm Loaded")
-]])()
-```
